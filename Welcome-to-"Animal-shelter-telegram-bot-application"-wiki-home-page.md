@@ -60,3 +60,6 @@ Once the 30 day period ends, the volunteers decide whether the animal stays with
   * If the adopter was assigned an additional probationary period, the bot informs him and indicates the number of additional days (14 or 30 days).
   * If the adopter has not passed the trial period, the bot notifies him of this and gives instructions on further steps.
   * If the bot cannot answer the client's questions, you can call a volunteer
+
+![AlgorythmENG](https://user-images.githubusercontent.com/98763717/180611057-dd274ca3-c19f-4619-9032-be04851c8581.jpg)
+
