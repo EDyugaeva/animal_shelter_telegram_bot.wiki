@@ -7,12 +7,12 @@ This is the entry point for the bot to communicate with the user.
 * The bot welcomes a new user, introduces itself and asks the user to choose a shelter:
 * Next, the bot displays a set of keys with options:
 
-  I. Show information about the shelter
-  II. How to adopt an animal from a shelter
-  III. Send a report about pet condition
-  IV. Call for a volunteer
+1. Show information about the shelter
+2. How to adopt an animal from a shelter
+3. Send a report about pet condition
+4. Call for a volunteer
 
-* If none of the options I-III is suitable, then the bot can call a volunteer
+* If none of the options 1-3 is suitable, then the bot can call a volunteer
 * If the user has already contacted the shelter before, then a new cycle begins with the set of keys
 
 ## Stage 1. Consultation with a new user
