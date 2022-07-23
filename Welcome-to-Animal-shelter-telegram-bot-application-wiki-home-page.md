@@ -46,10 +46,12 @@ After the new adopter took the animal from the shelter, he is obliged to send in
   * Animal diet
   * General well-being and getting used to a new place
   * Change in behaviour: abandoning old habits, acquiring new ones
+
 The report must be sent every day, there are no restrictions in the day on the time for submitting the report. Every day, volunteers review all submitted reports after 21.00. If the adopter did not fill out the report properly, the volunteer can give feedback through the bot in the standard form: “Dear adopter, we noticed that you are not filling out the report in as much detail as necessary. Please take a more responsible approach to this activity. Otherwise, shelter volunteers will be required to personally check the conditions of the animal.”
 The user enters the database of new adopters through a volunteer who brings him there.
 The task of the bot is to accept information as input and, if the user does not send information, remind about it, and if more than 2 days pass, then send a request to the volunteer to contact the adoptive parent.
 Once the 30 day period ends, the volunteers decide whether the animal stays with the owner or not. The probationary period may be passed, may be extended for another 14 or 30 days, or may not be passed.
+
   * Bot can send a daily report form
   * If the user sent only a photo, then the bot can request a text
   * If the user sent only text, then the bot can request a photo
