@@ -12,7 +12,7 @@ This is the entry point for the bot to communicate with the user.
   3. Send a report about pet condition
   4. Call for a volunteer
 
-* If none of the options 1-3 is suitable, then the bot can call a volunteer
+* If none of the options i-iii is suitable, then the bot can call a volunteer
 * If the user has already contacted the shelter before, then a new cycle begins with the set of keys
 
 ## Stage 1. Consultation with a new user
