@@ -61,5 +61,9 @@ Once the 30 day period ends, the volunteers decide whether the animal stays with
   * If the adopter has not passed the trial period, the bot notifies him of this and gives instructions on further steps.
   * If the bot cannot answer the client's questions, you can call a volunteer
 
-![AlgorythmENG](https://user-images.githubusercontent.com/98763717/180611057-dd274ca3-c19f-4619-9032-be04851c8581.jpg)
+## Algorithm of application
+
+![AlgorythmENG](https://user-images.githubusercontent.com/98763717/180611152-a9aadd2e-fb42-408a-97ed-35a4a8bef530.jpg)
+
+
 
