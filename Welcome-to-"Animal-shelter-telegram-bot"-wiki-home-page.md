@@ -3,8 +3,13 @@
 ## Stage 0. Query definition
 
 This is the entry point for the bot to communicate with the user.
-
 * The bot welcomes a new user, introduces itself and asks the user to choose a shelter:
+
+   - Shelter for cats
+   - Dog shelter
+
+  You can't choose both
+
 * Next, the bot displays a set of keys with options:
 
 1. Show information about the shelter
